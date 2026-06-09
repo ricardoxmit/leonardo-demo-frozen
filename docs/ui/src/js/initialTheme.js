@@ -30,4 +30,13 @@ let _theme = new Leo.Theme({
 
 window._theme = _theme;
 
-export {tempGray, _theme};
+
+// Stub state added for demo-stable: these were imported by getThemeData/colorDetailsPanel/createSVGuiKit
+// but never defined in initialTheme.js. Empty array/object lets the build succeed; the dependent pages
+// (theme/scales/tools details panel + SVG export) will need real implementations to work fully.
+let _colorScales = [];
+let _themeTypography = {};
+window._colorScales = _colorScales;
+window._themeTypography = _themeTypography;
+
+export {tempGray, _theme, _colorScales, _themeTypography};
